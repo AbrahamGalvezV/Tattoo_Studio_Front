@@ -2,19 +2,18 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-
 }
 
 h1, .img {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
 }
 
 .main-text {
     margin: 0 0 50px;
-    width: 500px;
-    
+    width: 100%;
+    max-width: 500px;
 }
-
 
 .main-img {
     display: flex;
@@ -23,9 +22,12 @@ h1, .img {
     gap: 40px;
 }
 
+@media (max-width: 575px) {
+    .main-text {
+        margin: 0 0 35px;
+    }
 
-
-
-
-
-
+    .main-img {
+        gap: 24px;
+    }
+}

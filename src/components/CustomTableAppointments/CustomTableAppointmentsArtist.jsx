@@ -126,7 +126,7 @@ export function CustomTableAppointmentsArtist() {
       />
       <div className="table__wrapper">
         {" "}
-        <Table striped bordered hover variant="dark">
+        <Table striped bordered hover responsive variant="dark">
           <thead>
             <tr>
             <th>Id</th>

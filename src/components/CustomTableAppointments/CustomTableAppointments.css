@@ -33,3 +33,32 @@ td {
     color: white;
     margin-bottom: 0;
 }
+.table__wrapper .table {
+    margin-bottom: 0;
+}
+
+.table__wrapper .table th,
+.table__wrapper .table td {
+    white-space: nowrap;
+}
+
+@media (max-width: 991px) {
+    .table__wrapper {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 575px) {
+    .table__wrapper {
+        font-size: 13px;
+    }
+
+    .table__btns {
+        margin: 15px 0;
+        gap: 20px;
+    }
+
+    .table__text {
+        font-size: 14px;
+    }
+}

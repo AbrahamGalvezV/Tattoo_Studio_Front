@@ -48,12 +48,14 @@ function Header() {
 
   return (
     <>
-      <Navbar data-bs-theme="dark" className="header">
+      <Navbar data-bs-theme="dark" className="header" expand="lg" collapseOnSelect>
         <Container>
           <Navbar.Brand as={Link} to="/" className="logo-name">
             NEON TATTOO
           </Navbar.Brand>
-          <Nav>
+          <Navbar.Toggle aria-controls="main-navbar" className="header__toggle" />
+          <Navbar.Collapse id="main-navbar" className="justify-content-end">
+          <Nav className="header__nav">
             <Nav.Link
               as={Link}
               to="/"
@@ -90,11 +92,12 @@ function Header() {
             )}
             {token && ( // Renderizar si el usuario está autenticado
               <>
-                <Nav.Link className={location.pathname === "/admin" || location.pathname === "/client" || location.pathname === "/artist" ?  "logo-name" : ""}  onClick={() => navigateToAccount()}>MY ACCOUNT</Nav.Link>
-                <Nav.Link onClick={() => logMeOut()}>LOGOUT</Nav.Link>
+                <Nav.Link className={location.pathname === "/admin" || location.pathname === "/client" || location.pathname === "/artist" ?  "logo-name" : ""}  eventKey="account" onClick={() => navigateToAccount()}>MY ACCOUNT</Nav.Link>
+                <Nav.Link eventKey="logout" onClick={() => logMeOut()}>LOGOUT</Nav.Link>
               </>
             )}
           </Nav>
+          </Navbar.Collapse>
         </Container>
       </Navbar>
     </>

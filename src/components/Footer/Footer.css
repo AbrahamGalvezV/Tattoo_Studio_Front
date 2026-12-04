@@ -1,3 +1,18 @@
 .footer.navbar .container {
     justify-content: center;
 }
+.footer.navbar .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+@media (max-width: 575px) {
+    .footer.navbar .nav {
+        gap: 0.25rem;
+    }
+
+    .footer.navbar .nav-link {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9rem;
+    }
+}

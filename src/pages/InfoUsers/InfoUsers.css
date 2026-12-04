@@ -17,3 +17,18 @@
   color: red;
   border: 1px solid #ff0000;
 }
+
+.info__btns {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 575px) {
+  .info__btns {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .info__btn {
+    margin: 0 auto 15px;
+  }
+}

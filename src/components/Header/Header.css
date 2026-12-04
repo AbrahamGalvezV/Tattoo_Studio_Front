@@ -19,3 +19,35 @@
     text-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff, 0 0 20px #ffffff, 0 0 40px #ff0000, 0 0 80px #ff0000, 0 0 90px #ff0000, 0 0 100px #ff0000, 0 0 150px #ff0000;
 }
 
+
+.header__toggle {
+    border: 1px solid rgba(255, 0, 0, 0.6);
+    box-shadow: 0 0 6px rgba(255, 0, 0, 0.6);
+}
+
+.header__toggle:focus {
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.9);
+}
+
+@media (max-width: 991px) {
+    .header.navbar .container {
+        flex-wrap: wrap;
+    }
+
+    .header__nav {
+        align-items: center;
+        padding: 1rem 0;
+        gap: 0.5rem;
+    }
+
+    .header__nav .nav-link {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 575px) {
+    .header .navbar-brand {
+        font-size: 1.1rem;
+        margin-right: 0;
+    }
+}

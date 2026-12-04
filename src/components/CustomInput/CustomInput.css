@@ -24,3 +24,19 @@
     border-color: red;
 }
 
+
+.input-design {
+    max-width: calc(100% - 2em);
+}
+
+@media (max-width: 575px) {
+    .input-design {
+        width: 100%;
+        max-width: 100%;
+        margin: 0.75em 0;
+    }
+
+    .custom-input-container {
+        padding: 0 0.5em;
+    }
+}

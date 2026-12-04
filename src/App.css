@@ -1,7 +1,19 @@
 #root {
-  width: 800px;
+  width: 100%;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
 }
 
+@media (max-width: 991px) {
+  #root {
+    padding: 1.5rem 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  #root {
+    padding: 1rem 0.5rem;
+  }
+}

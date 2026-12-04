@@ -23,3 +23,16 @@
     border-color: transparent;
     
 }
+.regularButtonClass,
+.regularButtonClass:hover {
+    max-width: 100%;
+}
+
+@media (max-width: 575px) {
+    .regularButtonClass,
+    .regularButtonClass:hover {
+        width: 100%;
+        max-width: 18em;
+        margin: 1.25em auto;
+    }
+}
